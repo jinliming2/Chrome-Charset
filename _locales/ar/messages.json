@@ -9,7 +9,7 @@
     "message": "Windows-1256,ISO-8859-6"
   },
   "tipCurrent": {
-    "message": "الصفحه الحاليه"
+    "message": "الصفحة الحالية"
   },
   "default": {
     "message": "الافتراضي"
@@ -70,5 +70,35 @@
   },
   "encodingVietnamese": {
     "message": "الفيتنامية"
+  },
+  "appShortName": {
+    "message": "Charset"
+  },
+  "cannotLoadLocalFile": {
+    "message": "لا تستطيع إضافة Charset تحميل ملفات بروتوكول file://!\nيرجى التحقق من خيار «السماح بالوصول إلى عناوين URL للملفات» في قائمة Chrome > أدوات أخرى > الإضافات > Charset."
+  },
+  "unknown": {
+    "message": "غير معروف"
+  },
+  "btnReset": {
+    "message": "إعادة ضبط"
+  },
+  "defaultEncodingEnabled": {
+    "message": "الترميز الافتراضي: $1"
+  },
+  "tipDisableDefaultEncoding": {
+    "message": "يمكنك تعطيل هذا من صفحة الخيارات"
+  },
+  "optionMenu": {
+    "message": "قائمة السياق"
+  },
+  "optionDefaultEncoding": {
+    "message": "الترميز الافتراضي"
+  },
+  "optionRecommendEncoding": {
+    "message": "مقترح"
+  },
+  "optionOtherEncoding": {
+    "message": "أخرى"
   }
 }
